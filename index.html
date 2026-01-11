@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bint-e-Amin Umrah Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">Bint-e-Amin</div>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="packages.html">Packages</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+        <h1>Welcome to Bint-e-Amin Umrah Services</h1>
+        <p id="hero-quote">"Embark on a spiritual journey of a lifetime."</p>
+        <a href="packages.html" class="btn">View Packages</a>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="highlights">
+    <h2>Why Choose Bint-e-Amin?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Trusted Experience</h3>
+            <p>Over 10 years guiding pilgrims safely and comfortably.</p>
+        </div>
+        <div class="card">
+            <h3>Premium Services</h3>
+            <p>Flights, hotels, transfers, and guided tours arranged for you.</p>
+        </div>
+        <div class="card">
+            <h3>24/7 Support</h3>
+            <p>Always available to assist you during your journey.</p>
+        </div>
+    </div>
+</section>
+
+<!-- MISSION -->
+<section class="mission">
+    <h2>Our Mission</h2>
+    <p>We aim to make your Umrah journey memorable by combining spiritual guidance, comfort, and excellence in every detail.</p>
+</section>
+
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <h2>Testimonials</h2>
+    <div class="cards">
+        <div class="card">
+            <p>"Bint-e-Amin made our Umrah journey smooth and spiritual. Highly recommended!"</p>
+            <h4>- Ayesha K.</h4>
+        </div>
+        <div class="card">
+            <p>"Excellent service, comfortable hotels, and caring guides. Truly memorable."</p>
+            <h4>- Muhammad R.</h4>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Bint-e-Amin Umrah Services. All rights reserved.</p>
+</footer>
+
+<script>
+const quotes = [
+    "Embark on a spiritual journey of a lifetime.",
+    "Travel with comfort, pray with peace.",
+    "Your journey, our commitment.",
+    "Guiding hearts to the Holy Kaaba.",
+    "Umrah is a journey for the soul, not just the body.",
+    "Experience serenity and blessings at the holy sites.",
+    "Every step you take, a step closer to Allah.",
+    "Let your heart find peace in the sacred journey.",
+    "Bint-e-Amin makes your Umrah safe, comfortable, and memorable.",
+    "From Makkah to Madina, we guide you every step of the way.",
+    "Spiritual journeys leave everlasting impressions on the heart.",
+    "Comfort, devotion, and excellence in every detail.",
+    "Your pilgrimage, our dedicated service.",
+    "A journey of faith, devotion, and peace.",
+    "We bring the holy experience closer to your heart."
+];
+
+let i = 0;
+const quoteElement = document.getElementById('hero-quote');
+
+function fadeQuote() {
+    quoteElement.style.opacity = 0;
+    setTimeout(() => {
+        quoteElement.textContent = quotes[i];
+        quoteElement.style.opacity = 1;
+        i = (i + 1) % quotes.length;
+    }, 800);
+}
+
+setInterval(fadeQuote, 5000);
+</script>
+</body>
+</html>
